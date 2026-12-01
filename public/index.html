@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Status Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand"><span class="logo"></span>Live Status</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="banner" class="banner operational">Checking systems...</section>
+    <div class="section-head">
+      <h2>System status</h2>
+      <div class="live"><span class="live-dot"></span><span id="updated">Last updated: loading...</span></div>
+    </div>
+    <section id="services" class="components"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

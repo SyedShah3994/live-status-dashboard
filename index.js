@@ -1,4 +1,5 @@
 const express = require('express');
+const path = require('path');
 const app = express();
 const PORT = 3000;
 
@@ -9,9 +10,7 @@ const services = [
   { name: 'Payments', status: 'down' }
 ];
 
-app.get('/', (req, res) => {
-  res.send('Live Status Dashboard is running');
-});
+app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/api/status', (req, res) => {
   res.json({
